@@ -158,6 +158,42 @@ Deployment Layer
 
 ---
 
+
+## Developer Toolkit
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![AI ML Learner](https://img.shields.io/badge/AI%20%2F%20ML-Learning-8B5CF6?style=for-the-badge)
+![Open to Internships](https://img.shields.io/badge/Career-Open%20to%20Internships-22C55E?style=for-the-badge)
+
+</div>
+
+## Featured Web Portfolio
+
+| Project | Highlights | Source | Demo |
+|---|---|---|---|
+| **Vasno** | Video discovery, carousel, filters, local watch history | [Repository](https://github.com/Tejas-c-0/YouTube-design) | [Website](https://tejas-c-0.github.io/YouTube-design/) |
+| **CampusOne** | Unofficial student portal, demo authentication, academic dashboard | [Repository](https://github.com/Tejas-c-0/Login-page) | [Website](https://tejas-c-0.github.io/Login-page/) |
+| **ClassWiz Showcase** | Animated product concept, responsive CSS model, QR link | [Repository](https://github.com/Tejas-c-0/Casio) | [Website](https://tejas-c-0.github.io/Casio/) |
+
+<div align="center">
+
+[![Vasno stars](https://img.shields.io/github/stars/Tejas-c-0/YouTube-design?style=flat-square&label=Vasno%20stars)](https://github.com/Tejas-c-0/YouTube-design)
+[![CampusOne stars](https://img.shields.io/github/stars/Tejas-c-0/Login-page?style=flat-square&label=CampusOne%20stars)](https://github.com/Tejas-c-0/Login-page)
+[![ClassWiz stars](https://img.shields.io/github/stars/Tejas-c-0/Casio?style=flat-square&label=ClassWiz%20stars)](https://github.com/Tejas-c-0/Casio)
+
+</div>
+
+Demo links depend on GitHub Pages deployment. These are independent educational projects.
+
+---
+
 ## DSA Track
 
 I have solved **50+ DSA / LeetCode-style problems** and practiced core patterns in both **Python** and **C**.
@@ -198,6 +234,23 @@ flowchart LR
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tejas-c-0&theme=github_dark" alt="Profile Summary" />
 
 </div>
+
+---
+
+## Contribution Insights
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tejas-c-0&theme=github_dark" alt="Contribution statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tejas-c-0&theme=github_dark&utcOffset=5.5" alt="Contribution time distribution" />
+</div>
+
+## Engineering Roadmap
+
+- [x] Build foundational ML projects
+- [x] Create responsive frontend portfolio projects
+- [ ] Strengthen SQL and DSA practice
+- [ ] Learn deep learning and advanced NLP
+- [ ] Build tested, documented end-to-end AI applications
 
 ---
 
