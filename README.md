@@ -178,13 +178,13 @@ Deployment Layer
 
 | Project | Highlights | Source | Demo |
 |---|---|---|---|
-| **Vasno** | Video discovery, carousel, filters, local watch history | [Repository](https://github.com/Tejas-c-0/YouTube-design) | [Website](https://tejas-c-0.github.io/YouTube-design/) |
+| **Ora** | Video discovery, carousel, filters, local watch history | [Repository](https://github.com/Tejas-c-0/YouTube-design) | [Website](https://tejas-c-0.github.io/YouTube-design/) |
 | **CampusOne** | Unofficial student portal, demo authentication, academic dashboard | [Repository](https://github.com/Tejas-c-0/Login-page) | [Website](https://tejas-c-0.github.io/Login-page/) |
 | **ClassWiz Showcase** | Animated product concept, responsive CSS model, QR link | [Repository](https://github.com/Tejas-c-0/Casio) | [Website](https://tejas-c-0.github.io/Casio/) |
 
 <div align="center">
 
-[![Vasno stars](https://img.shields.io/github/stars/Tejas-c-0/YouTube-design?style=flat-square&label=Vasno%20stars)](https://github.com/Tejas-c-0/YouTube-design)
+[![Ora stars](https://img.shields.io/github/stars/Tejas-c-0/YouTube-design?style=flat-square&label=Ora%20stars)](https://github.com/Tejas-c-0/YouTube-design)
 [![CampusOne stars](https://img.shields.io/github/stars/Tejas-c-0/Login-page?style=flat-square&label=CampusOne%20stars)](https://github.com/Tejas-c-0/Login-page)
 [![ClassWiz stars](https://img.shields.io/github/stars/Tejas-c-0/Casio?style=flat-square&label=ClassWiz%20stars)](https://github.com/Tejas-c-0/Casio)
 
